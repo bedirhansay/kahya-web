@@ -436,7 +436,7 @@ export const features: Feature[] = [
     title: "Söyleyin, Kahya hazırlasın, siz onaylayın",
     lead:
       "Kahya AI ofisinizin kayıtlarına bakarak yanıt verir ve iş hazırlar: görev, not, tahsilat, toplantı, e-posta taslağı. Her öneri bir kart olarak gelir. Siz Onayla demeden hiçbir şey kaydedilmez.",
-    screen: { src: "/screens/ai.webp", alt: "Kahya AI: vadesi geçen iki müşteri için hazırlanan hatırlatma kartı, onay bekliyor. Örnek veri." },
+    screen: { src: "/screens/ai.webp", alt: "Cari kartının üstünde açılan Kahya paneli: bağlam etiketi, öneri çipleri ve Günün özeti, Tahsilat, Belgeden kayıt kartları. Örnek veri." },
     tutorials: ["kahya-ai"],
     points: [
       {
